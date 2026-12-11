@@ -56,7 +56,7 @@ class User extends Authenticatable
     /**
      * Get a masked version of the phone number for display (e.g. 0812****789).
      */
-    public function maskedPhone(): string
+    protected function getMaskedPhoneAttribute(): string
     {
         $phone = $this->phone;
 
