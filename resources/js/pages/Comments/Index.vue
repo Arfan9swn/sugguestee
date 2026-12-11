@@ -35,6 +35,7 @@ const showDeleteModal = ref(false);
 const isOwn = (comment: Comment) => comment.user_id === props.auth.user?.id;
 
 const handleCreate = (body: string) => {
+    form.body = body;
     form.post('/comments', {
         onSuccess: () => form.reset(),
     });
